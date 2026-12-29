@@ -24,3 +24,8 @@ rustc-ice-*.txt
 #.idea/
 *.exe
 .git-sha1-backup/
+
+
+# Added by cargo
+
+/target
